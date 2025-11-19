@@ -1,0 +1,47 @@
+# Admin Credentials
+1. email: admin@example.com
+password: admin123
+
+2. email: purvajadhav8698@gmail.com
+password: purva@123
+
+# Driver Credentials
+1. email: swaraj@gmail.com
+password: swaraj
+
+2. email: purvajadhav9075@gmail.com
+password: purva@123
+
+3. email: sahil@gmail.com
+password: sahil1
+
+4. email: durvesh@gmail.com
+password: durvesh
+
+5. email: anchal@gmail.com
+password: anchal
+
+6. email: madanpiske@gmail.com
+password: madan1
+
+7. email: dhanashrigandas@gmail.com
+password: dhanashri
+
+# Security Credentials
+1. email: ram@gmail.com
+password: ram123
+
+2. email: sham@gmail.com
+password: sham123
+
+3. email: ramesh@gmail.com
+password: ramesh123
+
+4. email: pandu@gmail.com
+password: pandu123
+
+5. email: sita@gmail.com
+password: sita123
+
+6. email: gita@gmail.com
+password: gita123
